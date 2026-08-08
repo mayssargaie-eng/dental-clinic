@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="g" x1="20" y1="10" x2="80" y2="95" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0BE7B"/>
+      <stop offset="0.5" stop-color="#C9A45C"/>
+      <stop offset="1" stop-color="#9E7C3A"/>
+    </linearGradient>
+  </defs>
+  <!-- abstract flame / tooth monogram -->
+  <path d="M50 6c6 14-2 20 6 32 5 8 4 18-3 24 3-9-2-13-6-18-6-7-9-16-3-26 3-5 7-8 9-12z" fill="url(#g)"/>
+  <path d="M35 40c8 4 10 14 6 22-3 6-2 13 3 18-9-2-16-9-17-19-1-9 3-16 8-21z" fill="url(#g)" opacity="0.92"/>
+  <path d="M62 46c6 5 8 14 4 21-3 6-9 10-16 10 6-4 7-11 6-17-1-5 1-10 6-14z" fill="url(#g)" opacity="0.8"/>
+  <path d="M32 78c10 8 26 8 36 0-4 9-13 15-23 14-6-1-10-4-13-14z" fill="url(#g)"/>
+</svg>

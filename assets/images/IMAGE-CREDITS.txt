@@ -1,0 +1,75 @@
+IMAGE ASSET GUIDE AND CREDITS
+=============================
+
+The website references stable, descriptive filenames so the client can replace any image later without changing HTML or CSS. Keep the same filename and dimensions when swapping an asset.
+
+All supplied website images were resized, cropped where needed, converted to WebP, and stripped of unnecessary metadata for web delivery.
+
+GENERAL DENTAL / CLINIC PHOTOGRAPHY
+------------------------------------
+Files:
+- dental/hero-slide-1.webp
+- dental/hero-slide-2.webp
+- dental/hero-slide-3.webp
+- dental/hero-slide-4.webp
+- dental/doctor-profile-home.webp
+- dental/doctor-profile-about.webp
+
+Source photographs are from Pexels and are used under the Pexels license:
+https://www.pexels.com/license/
+
+Source pages:
+- https://www.pexels.com/photo/5622014/
+- https://www.pexels.com/photo/7789704/
+- https://www.pexels.com/photo/6627568/
+- https://www.pexels.com/photo/4269692/
+- https://www.pexels.com/photo/14052564/
+- https://www.pexels.com/photo/18523995/
+
+BEFORE / AFTER CASE PHOTOGRAPHY
+-------------------------------
+The following files are cropped and resized derivatives. The original creators and licenses are listed below.
+
+case-1-before.webp / case-1-after.webp
+- Original: “Faccette estetiche confronto prima e dopo.jpg”
+- Creator: Yvul
+- License: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Faccette_estetiche_confronto_prima_e_dopo.jpg
+- License: https://creativecommons.org/licenses/by-sa/4.0/
+
+case-2-before.webp / case-2-after.webp
+- Original: “Plaque Disclosing Gel.png”
+- Creator: Ajeverett
+- License: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Plaque_Disclosing_Gel.png
+- License: https://creativecommons.org/licenses/by-sa/4.0/
+
+case-3-before.webp / case-3-after.webp
+- Original: “Gingivitis-before-and-after-3.jpg”
+- Creator: Onetimeuseaccount
+- License: CC0 1.0
+- Source: https://commons.wikimedia.org/wiki/File:Gingivitis-before-and-after-3.jpg
+- License: https://creativecommons.org/publicdomain/zero/1.0/
+
+case-4-before.webp / case-4-after.webp
+- Original: “Seaton eyes covered.jpg”
+- Creator: Dr. William Letcher
+- License selected for these derivatives: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Seaton_eyes_covered.jpg
+- License: https://creativecommons.org/licenses/by-sa/3.0/
+
+case-5-before.webp / case-5-after.webp
+- Original: “Braces Close Diastema Spaces.jpg”
+- Creator: Bryon Viechnicki
+- License: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Braces_Close_Diastema_Spaces.jpg
+- License: https://creativecommons.org/licenses/by-sa/3.0/
+
+case-6-before.webp / case-6-after.webp
+- Original: “Before and After Photos following Orthodontic Treatment - Teeth Braces.jpg”
+- Creator: Jeffrey Dorfman
+- License: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Before_and_After_Photos_following_Orthodontic_Treatment_-_Teeth_Braces.jpg
+- License: https://creativecommons.org/licenses/by-sa/3.0/
+
+No creator or source listed above endorses Dr. Alaa Haggag or this website.

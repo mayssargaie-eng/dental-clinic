@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    (function () {
+      var lang = 'ar';
+      var queryLang = null;
+      var storedLang = null;
+      try { queryLang = new URLSearchParams(window.location.search).get('lang'); }
+      catch (e) { /* Ignore malformed or unsupported query strings. */ }
+      try { storedLang = window.localStorage.getItem('da-lang'); }
+      catch (e) { /* Storage may be unavailable in restricted browser contexts. */ }
+      if (queryLang === 'ar' || queryLang === 'en') lang = queryLang;
+      else if (storedLang === 'ar' || storedLang === 'en') lang = storedLang;
+      document.documentElement.setAttribute('lang', lang);
+      document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      if (lang === 'en') document.documentElement.classList.add('lang-initializing');
+    })();
+  </script>
+  <title data-ar="نبذة عني — د. علاء حجاج" data-en="About — Dr. Alaa Haggag">نبذة عني — د. علاء حجاج</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=El+Messiri:wght@500;600;700&family=Jost:wght@400;500;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="assets/images/logo.png" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Dr. Alaa Haggag">
+        <img class="brand__mark" src="assets/images/logo.png" alt="Dr. Alaa Haggag" onerror="this.onerror=null;this.src='assets/images/logo-mark.svg'" />
+        <span class="brand__text">
+          <span class="brand__name" data-ar="د. علاء حجاج" data-en="Dr. Alaa Haggag">د. علاء حجاج</span>
+          <span class="brand__tag" data-ar="تجميل الأسنان" data-en="Dental Aesthetics">تجميل الأسنان</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="about.html" class="is-active" data-ar="نبذة عني" data-en="About">نبذة عني</a>
+        <a href="works.html" data-ar="أعمالي" data-en="Works">أعمالي</a>
+        <a href="contact.html" data-ar="تواصل معي" data-en="Contact">تواصل معي</a>
+        <a href="contact.html" class="btn" data-ar="احجز استشارة" data-en="Book a Consultation">احجز استشارة</a>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="btn" data-ar="احجز استشارة" data-en="Book a Consultation">احجز استشارة</a>
+        <button class="lang-toggle" data-lang-toggle type="button" aria-label="Switch language">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+          <span data-lang-label>EN</span>
+        </button>
+        <button class="nav-toggle" aria-label="Menu" type="button"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-backdrop"></div>
+
+  <main>
+    <!-- ===================== PAGE HERO ===================== -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" style="justify-content:center;" data-ar="نبذة عني" data-en="About Me">نبذة عني</span>
+        <h1 class="display" data-ar="د. علاء حجاج" data-en="Dr. Alaa Haggag">د. علاء حجاج</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+          <span class="sep">/</span>
+          <span data-ar="نبذة عني" data-en="About">نبذة عني</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===================== BIO ===================== -->
+    <section class="section">
+      <div class="container about-grid">
+        <div class="about-figure reveal">
+          <!-- Replace this file later with the client portrait without changing the markup. -->
+          <img src="assets/images/dental/doctor-profile-about.webp" alt="Dental professionals providing clinical care" width="900" height="1200" loading="lazy" />
+        </div>
+        <div class="reveal d1">
+          <span class="eyebrow" data-ar="استشاري تجميل الأسنان" data-en="Cosmetic Dentistry Consultant">استشاري تجميل الأسنان</span>
+          <h2 class="h2" data-ar="شغفٌ بالتفاصيل، والتزامٌ بالجمال الطبيعي" data-en="A passion for detail, a commitment to natural beauty">شغفٌ بالتفاصيل، والتزامٌ بالجمال الطبيعي</h2>
+          <p data-ar="أنا د. علاء حجاج، استشاري متخصص في تجميل وتصميم الابتسامة. على مدار أكثر من اثني عشر عاماً، كرّست ممارستي لفنٍّ واحد: إعادة رسم الابتسامات بطريقة تبدو طبيعية تماماً وتناسب كل شخص على حدة." data-en="I'm Dr. Alaa Haggag, a consultant specialized in cosmetic dentistry and smile design. For more than twelve years, I have devoted my practice to a single craft: redrawing smiles in a way that looks entirely natural and suits each individual.">أنا د. علاء حجاج، استشاري متخصص في تجميل وتصميم الابتسامة.</p>
+          <p data-ar="أؤمن أن الابتسامة الناجحة ليست مجرد أسنان بيضاء، بل تناغم دقيق بين ملامح الوجه، اللثة، والأسنان. لذلك أعتمد على التخطيط الرقمي والتقنيات الحديثة لأمنح كل مريض تجربة راقية ونتيجة تدوم." data-en="I believe a successful smile isn't just white teeth — it's a precise harmony between facial features, gums, and teeth. That's why I rely on digital planning and modern techniques to give every patient a refined experience and a lasting result.">أؤمن أن الابتسامة الناجحة ليست مجرد أسنان بيضاء، بل تناغم دقيق بين ملامح الوجه، اللثة، والأسنان.</p>
+          <a href="contact.html" class="btn" style="margin-top:14px;" data-ar="احجز استشارة" data-en="Book a Consultation">احجز استشارة</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CREDENTIALS ===================== -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="credential-strip reveal">
+          <div class="credential"><b>+12</b><span data-ar="سنة خبرة" data-en="Years experience">سنة خبرة</span></div>
+          <div class="credential"><b>+1500</b><span data-ar="حالة ناجحة" data-en="Successful cases">حالة ناجحة</span></div>
+          <div class="credential"><b>+20</b><span data-ar="شهادة ودورة" data-en="Certifications">شهادة ودورة</span></div>
+          <div class="credential"><b>98%</b><span data-ar="رضا المرضى" data-en="Satisfaction">رضا المرضى</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PHILOSOPHY ===================== -->
+    <section class="section section--beige">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow" data-ar="فلسفة العمل" data-en="Work Philosophy">فلسفة العمل</span>
+          <h2 class="h2" data-ar="مبادئ تقود كل حالة" data-en="Principles That Guide Every Case">مبادئ تقود كل حالة</h2>
+          <hr class="accent-line" />
+        </div>
+        <div class="philosophy-grid" style="max-width:960px; margin-inline:auto;">
+          <article class="philosophy-card reveal">
+            <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div>
+            <h3 data-ar="الدقة أولاً" data-en="Precision First">الدقة أولاً</h3>
+            <p data-ar="أخطّط لكل حالة رقمياً قبل لمس أي سن، لضمان نتيجة متوقعة ومدروسة بدقة." data-en="I plan every case digitally before touching a single tooth, to guarantee a predictable, carefully studied result.">أخطّط لكل حالة رقمياً قبل لمس أي سن، لضمان نتيجة متوقعة ومدروسة بدقة.</p>
+          </article>
+          <article class="philosophy-card reveal d1">
+            <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 8c0-3-2.5-5-5-5-2 0-3 1-3 2 0-1-1-2-3-2-2.5 0-5 2-5 5 0 6 8 11 8 11s8-5 8-11z"/></svg></div>
+            <h3 data-ar="جمالٌ طبيعي" data-en="Natural Beauty">جمالٌ طبيعي</h3>
+            <p data-ar="هدفي دائماً نتيجة لا يلاحظ أحد أنها مصطنعة — ابتسامة تبدو وكأنها لك منذ البداية." data-en="My goal is always a result no one can tell is artificial — a smile that looks as if it has always been yours.">هدفي دائماً نتيجة لا يلاحظ أحد أنها مصطنعة.</p>
+          </article>
+          <article class="philosophy-card reveal d2">
+            <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3s7 3 7 9c0 5-3 9-7 9s-7-4-7-9c0-6 7-9 7-9z"/></svg></div>
+            <h3 data-ar="راحة المريض" data-en="Patient Comfort">راحة المريض</h3>
+            <p data-ar="تجربة علاجية هادئة وخالية من القلق، في بيئة راقية تشعر فيها بالاطمئنان." data-en="A calm, anxiety-free treatment experience in a refined environment where you feel at ease.">تجربة علاجية هادئة وخالية من القلق، في بيئة راقية تشعر فيها بالاطمئنان.</p>
+          </article>
+          <article class="philosophy-card reveal d3">
+            <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/></svg></div>
+            <h3 data-ar="علاقة تدوم" data-en="A Lasting Relationship">علاقة تدوم</h3>
+            <p data-ar="متابعة شخصية بعد العلاج لأن رحلتك مع ابتسامتك لا تنتهي عند آخر جلسة." data-en="Personal follow-up after treatment, because your journey with your smile doesn't end at the last session.">متابعة شخصية بعد العلاج لأن رحلتك مع ابتسامتك لا تنتهي عند آخر جلسة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="section cta-band">
+      <span class="cta-ornament" aria-hidden="true">✦</span>
+      <div class="container cta-band__inner reveal">
+        <h2 class="display" data-ar="هل أنت مستعد لابتسامة جديدة؟" data-en="Ready for a New Smile?">هل أنت مستعد لابتسامة جديدة؟</h2>
+        <p class="lead" data-ar="دعنا نبدأ رحلتك نحو الابتسامة التي تستحقها." data-en="Let's begin your journey toward the smile you deserve.">دعنا نبدأ رحلتك نحو الابتسامة التي تستحقها.</p>
+        <a href="contact.html" class="btn" data-ar="تواصل معي" data-en="Get in Touch">تواصل معي</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img class="brand__mark" src="assets/images/logo.png" alt="Dr. Alaa Haggag" onerror="this.onerror=null;this.src='assets/images/logo-mark.svg'" />
+            <span class="brand__text">
+              <span class="brand__name" style="color:var(--off-white)" data-ar="د. علاء حجاج" data-en="Dr. Alaa Haggag">د. علاء حجاج</span>
+              <span class="brand__tag" data-ar="تجميل الأسنان" data-en="Dental Aesthetics">تجميل الأسنان</span>
+            </span>
+          </a>
+          <p data-ar="عيادة متخصصة في تجميل وتصميم الابتسامة، نجمع بين الدقة الطبية والذوق الرفيع لنمنحك ابتسامة طبيعية تدوم." data-en="A clinic specialized in cosmetic dentistry and smile design, blending medical precision with refined taste for a natural smile that lasts.">عيادة متخصصة في تجميل وتصميم الابتسامة.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 8h2V5h-2c-2 0-3 1.5-3 3.5V11H9v3h2v7h3v-7h2l.5-3H14V8.5c0-.3.2-.5.5-.5z"/></svg></a>
+            <a href="#" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.93 7.93 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93a7.9 7.9 0 0 0-2.327-5.607m-5.607 12.2a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.25a6.56 6.56 0 0 1-1.007-3.505c0-3.636 2.958-6.593 6.598-6.593a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.6-6.599 6.592m3.616-4.938c-.198-.099-1.17-.578-1.352-.643-.181-.066-.313-.099-.445.099-.132.197-.51.643-.626.775-.115.132-.23.148-.428.05-.198-.1-.836-.308-1.592-.984-.588-.525-.985-1.173-1.1-1.371-.116-.198-.013-.305.086-.403.09-.088.198-.23.297-.346.099-.115.132-.198.198-.33.066-.132.033-.247-.017-.346-.05-.099-.445-1.074-.61-1.47-.16-.389-.323-.336-.445-.342-.115-.006-.247-.007-.379-.007a.73.73 0 0 0-.528.247c-.181.198-.692.676-.692 1.65s.709 1.916.808 2.049c.099.132 1.394 2.132 3.377 2.991.471.203.839.324 1.125.415.473.15.904.129 1.245.078.38-.057 1.17-.478 1.335-.94.165-.462.165-.858.115-.94-.049-.084-.181-.133-.38-.232"/></svg></a>
+            <a href="#" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 4c.5 2.5 2 4 4 4.3M15 4v9.5a3.5 3.5 0 1 1-3-3.4"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 data-ar="الموقع" data-en="Navigation">الموقع</h4>
+          <ul>
+            <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+            <li><a href="about.html" data-ar="نبذة عني" data-en="About">نبذة عني</a></li>
+            <li><a href="works.html" data-ar="أعمالي" data-en="Works">أعمالي</a></li>
+            <li><a href="contact.html" data-ar="تواصل معي" data-en="Contact">تواصل معي</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-ar="الخدمات" data-en="Services">الخدمات</h4>
+          <ul>
+            <li><a href="index.html#services" data-ar="تجميل الأسنان" data-en="Dental Aesthetics">تجميل الأسنان</a></li>
+            <li><a href="index.html#services" data-ar="تصميم الابتسامة" data-en="Smile Design">تصميم الابتسامة</a></li>
+            <li><a href="index.html#services" data-ar="تبييض الأسنان" data-en="Whitening">تبييض الأسنان</a></li>
+            <li><a href="index.html#services" data-ar="عدسات الأسنان" data-en="Veneers">عدسات الأسنان</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-ar="تواصل معنا" data-en="Get in Touch">تواصل معنا</h4>
+          <ul class="footer-contact">
+            <li><a href="tel:+201001234567"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h3l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span dir="ltr">+20 100 123 4567</span></a></li>
+            <li><a href="mailto:info@dralaahaggag.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span dir="ltr">info@dralaahaggag.com</span></a></li>
+            <li><a href="https://maps.google.com/?q=Fifth+Settlement+New+Cairo+Egypt" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-ar="التجمع الخامس، القاهرة الجديدة، مصر" data-en="Fifth Settlement, New Cairo, Egypt">التجمع الخامس، القاهرة الجديدة، مصر</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-ar="© 2026 د. علاء حجاج. جميع الحقوق محفوظة." data-en="© 2026 Dr. Alaa Haggag. All rights reserved.">© 2026 د. علاء حجاج. جميع الحقوق محفوظة.</span>
+        <span data-ar="تصميم وتطوير — تميّز" data-en="Designed &amp; developed by Tamyouz">تصميم وتطوير — تميّز</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
